@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="596" viewBox="0 0 960 596" font-family="Arial, sans-serif" fill="#f5f7ff">
+<title>ResolveX AI incident dashboard illustration</title>
+<defs><linearGradient id="chart" x2="0" y2="1"><stop stop-color="#6d96ff" stop-opacity=".64"/><stop offset="1" stop-color="#6d96ff" stop-opacity=".02"/></linearGradient></defs>
+<rect width="960" height="596" fill="#0d121e"/>
+<path d="M0 84H960M0 478H960" stroke="#323b4d" stroke-width="2"/>
+<path d="M32 42h10l7-16 10 33 7-17h10" stroke="#82a5ff" fill="none" stroke-linecap="round" stroke-width="5"/>
+<text x="90" y="51" font-size="28" font-weight="bold">ResolveX AI</text><text x="293" y="50" fill="#a7b5cf" font-size="22">Incident dashboard</text>
+<circle cx="830" cy="42" r="6" fill="#9abaff"/><text x="846" y="49" fill="#ced8f4" font-size="20">Demo</text>
+<text x="36" y="144" font-size="32" font-weight="bold">Response time spike</text>
+<text x="36" y="179" font-size="20" fill="#acb6c9">API gateway   /   Incident investigation</text>
+<rect x="698" y="114" width="222" height="52" rx="10" fill="#382c1c"/>
+<text x="809" y="148" font-size="22" text-anchor="middle" fill="#ffcb7e">Awaiting approval</text>
+<rect x="36" y="216" width="535" height="230" rx="14" fill="#151e2e" stroke="#303a50"/>
+<text x="60" y="259" font-size="22" fill="#edf2fc">API latency</text>
+<g transform="translate(60,283) scale(.81,1.16)">
+<path d="M0 8H600M0 38H600M0 68H600M0 98H600" stroke="#323e56"/>
+<path d="M0 93L4 87L8 91L12 91L16 84L20 84L24 94L28 94L32 87L36 92L40 93L44 89L48 93L52 86L56 94L60 89L64 86L68 82L72 94L76 94L80 87L84 90L88 94L92 90L96 94L100 87L104 93L108 89L112 89L116 81L120 92L124 93L128 89L132 88L136 94L140 92L144 93L148 88L152 91L156 89L160 92L164 80L168 89L172 92L176 90L180 87L184 93L188 93L192 92L196 89L200 89L204 90L208 94L212 80L216 86L220 91L224 92L228 85L232 89L236 92L240 89L244 88L248 87L252 88L256 89L260 74L264 71L268 83L272 82L276 81L280 81L284 80L288 74L292 59L296 64L300 67L304 75L308 74L312 49L316 64L320 32L324 36L328 49L332 56L336 83L340 50L344 42L348 26L352 14L356 48L360 33L364 78L368 57L372 34L376 35L380 21L384 58L388 60L392 69L396 76L400 50L404 59L408 36L412 61L416 75L420 75L424 79L428 76L432 76L436 76L440 76L444 85L448 86L452 91L456 76L460 81L464 86L468 88L472 82L476 91L480 91L484 93L488 92L492 88L496 93L500 94L504 83L508 84L512 91L516 94L520 84L524 90L528 91L532 95L536 95L540 89L544 94L548 94L552 85L556 83L560 93L564 92L568 85L572 87L576 91L580 93L584 94L588 90L592 92L596 93L600 88V110H0Z" fill="url(#chart)"/>
+<path d="M0 93L4 87L8 91L12 91L16 84L20 84L24 94L28 94L32 87L36 92L40 93L44 89L48 93L52 86L56 94L60 89L64 86L68 82L72 94L76 94L80 87L84 90L88 94L92 90L96 94L100 87L104 93L108 89L112 89L116 81L120 92L124 93L128 89L132 88L136 94L140 92L144 93L148 88L152 91L156 89L160 92L164 80L168 89L172 92L176 90L180 87L184 93L188 93L192 92L196 89L200 89L204 90L208 94L212 80L216 86L220 91L224 92L228 85L232 89L236 92L240 89L244 88L248 87L252 88L256 89L260 74L264 71L268 83L272 82L276 81L280 81L284 80L288 74L292 59L296 64L300 67L304 75L308 74L312 49L316 64L320 32L324 36L328 49L332 56L336 83L340 50L344 42L348 26L352 14L356 48L360 33L364 78L368 57L372 34L376 35L380 21L384 58L388 60L392 69L396 76L400 50L404 59L408 36L412 61L416 75L420 75L424 79L428 76L432 76L436 76L440 76L444 85L448 86L452 91L456 76L460 81L464 86L468 88L472 82L476 91L480 91L484 93L488 92L492 88L496 93L500 94L504 83L508 84L512 91L516 94L520 84L524 90L528 91L532 95L536 95L540 89L544 94L548 94L552 85L556 83L560 93L564 92L568 85L572 87L576 91L580 93L584 94L588 90L592 92L596 93L600 88" fill="none" stroke="#85aaff" stroke-width="3" stroke-linejoin="round"/>
+<path d="M348 0V110" stroke="#aac0f7" stroke-dasharray="4 4"/>
+<circle cx="348" cy="9" r="6" stroke="white" stroke-width="2" fill="#4f80ff"/>
+</g>
+<rect x="595" y="216" width="325" height="230" rx="14" fill="#151e2e" stroke="#303a50"/>
+<text x="621" y="258" font-size="22">Proposed action</text>
+<text x="621" y="302" fill="#aebbd1" font-size="21">Roll back deployment</text>
+<text x="621" y="337" font-size="19" fill="#ffcb7e">Medium risk</text>
+<rect x="621" y="365" width="270" height="54" rx="9" fill="#305cda"/><text x="756" y="400" text-anchor="middle" font-size="22">Review plan</text>
+<path d="M80 518H877" stroke="#36445c" stroke-width="3"/><path d="M80 518H682" stroke="#6b99ff" stroke-width="3"/>
+<circle cx="80" cy="518" r="10" stroke="#111827" stroke-width="4" fill="#8aaaff"/><text x="80" y="563" text-anchor="middle" font-size="21" fill="#c6cfe0">Monitor</text><circle cx="279" cy="518" r="10" stroke="#111827" stroke-width="4" fill="#8aaaff"/><text x="279" y="563" text-anchor="middle" font-size="21" fill="#c6cfe0">Detective</text><circle cx="478" cy="518" r="10" stroke="#111827" stroke-width="4" fill="#8aaaff"/><text x="478" y="563" text-anchor="middle" font-size="21" fill="#c6cfe0">Planner</text><circle cx="677" cy="518" r="10" stroke="#111827" stroke-width="4" fill="#ffcb7e"/><text x="677" y="563" text-anchor="middle" font-size="21" fill="#ffcb7e">Human review</text><circle cx="876" cy="518" r="10" stroke="#111827" stroke-width="4" fill="#637187"/><text x="876" y="563" text-anchor="middle" font-size="21" fill="#c6cfe0">Report</text>
+</svg>
